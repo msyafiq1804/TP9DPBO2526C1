@@ -88,3 +88,12 @@ Database `mvp_kandidat_db` memiliki dua tabel utama yang masing-masing dikelola 
    Ketika tombol **Hapus** ditekan dan dikonfirmasi oleh pengguna, form mengirimkan request `POST` berisi `action="hapus"` dan `id` data terkait. Presenter meneruskan `id` tersebut ke Model untuk mengeksekusi query `DELETE`, lalu memperbarui tampilan daftar data.
 
 ---
+
+## 3. Dokumentasi
+
+
+
+https://github.com/user-attachments/assets/02756b9e-8f49-4d26-84d3-661fcfbfc048
+
+
+
